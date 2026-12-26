@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Devanagari", "Noto Naskh Arabic", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Naskh Arabic", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Naskh Arabic", "Plus Jakarta Sans", serif;
+  --font-hindi: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+
+  --color-masjid-emerald: #0F5143;
+  --color-masjid-emerald-hover: #0B4034;
+  --color-masjid-emerald-light: #4EA894;
+  --color-masjid-brass: #9A7638;
+  --color-masjid-brass-light: #C9A461;
+  --color-masjid-canvas: #F6F5F1;
+  --color-masjid-canvas-dark: #0E1615;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html[lang="ur"] {
+    font-family: var(--font-urdu);
+  }
+
+  html[lang="ur"] body {
+    line-height: 1.7;
+  }
+
+  html[lang="hi"] {
+    font-family: var(--font-hindi);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  html[lang="ur"] h1,
+  html[lang="ur"] h2,
+  html[lang="ur"] .font-display {
+    font-family: var(--font-urdu);
+    line-height: 1.45;
+  }
+
+  html[lang="hi"] h1,
+  html[lang="hi"] h2,
+  html[lang="hi"] .font-display {
+    font-family: var(--font-hindi);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

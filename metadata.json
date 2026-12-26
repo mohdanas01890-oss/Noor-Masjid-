@@ -1,0 +1,10 @@
+{
+  "name": "Remix Noor Masjid Kureni",
+  "description": "Guest-ready prayer times, Hanafi Asr preference, English/Hindi/Urdu language selector, Qibla compass, tasbeeh counter, and local timetable companion for Noor Masjid Kureni.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

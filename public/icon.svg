@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#0F5143"/>
+  <!-- Outer subtle architectural arch frame -->
+  <path d="M136 392V240c0-66.274 53.726-120 120-120s120 53.726 120 120v152" fill="none" stroke="#C9A461" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner base line -->
+  <line x1="116" y1="392" x2="396" y2="392" stroke="#C9A461" stroke-width="18" stroke-linecap="round"/>
+  <!-- Crescent moon -->
+  <path d="M278 188a58 58 0 1 0 40 99 48 48 0 1 1-40-99z" fill="#F6F5F1"/>
+  <!-- Eight-point small star accent -->
+  <circle cx="304" cy="212" r="9" fill="#C9A461"/>
+</svg>
